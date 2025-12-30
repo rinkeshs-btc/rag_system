@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background-color: #343541;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.chat-container {
+    width: 420px;
+    height: 600px;
+    background-color: #444654;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    padding: 15px;
+    background-color: #202123;
+    color: #fff;
+    text-align: center;
+    font-weight: bold;
+}
+
+.chat-box {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.message {
+    max-width: 80%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    line-height: 1.4;
+}
+
+.user {
+    background-color: #0b93f6;
+    color: white;
+    align-self: flex-end;
+}
+
+.bot {
+    background-color: #e5e5ea;
+    color: black;
+    align-self: flex-start;
+}
+
+.chat-input {
+    display: flex;
+    padding: 10px;
+    background-color: #202123;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+.chat-input button {
+    margin-left: 10px;
+    padding: 10px 15px;
+    border: none;
+    background-color: #19c37d;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.chat-input input[type="file"] {
+    color: white;
+    font-size: 12px;
+}
+.upload-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #444654;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 24px;
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+}
+
+.upload-btn:hover {
+    background-color: #565869;
+}

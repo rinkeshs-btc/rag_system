@@ -1,0 +1,8 @@
+flask
+faiss-cpu
+sentence-transformers
+numpy
+pypdf
+groq
+python-dotenv
+werkzeug==3.0.1

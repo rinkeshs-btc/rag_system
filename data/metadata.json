@@ -1,0 +1,62 @@
+[
+  {
+    "type": "conversation",
+    "user_id": "default_user",
+    "role": "user",
+    "content": "What happens if I miss an installment?"
+  },
+  {
+    "type": "conversation",
+    "user_id": "default_user",
+    "role": "assistant",
+    "content": "If you miss an installment, it may result in late payment charges and a negative impact on your credit score. Additionally, you may be charged a penalty interest rate on the outstanding amount. It is recommended to contact our customer service to discuss possible options for repayment."
+  },
+  {
+    "type": "conversation",
+    "user_id": "default_user",
+    "role": "user",
+    "content": "hi"
+  },
+  {
+    "type": "conversation",
+    "user_id": "default_user",
+    "role": "assistant",
+    "content": "Good morning. How may I assist you today?"
+  },
+  {
+    "type": "conversation",
+    "user_id": "default_user",
+    "role": "user",
+    "content": "what can you do"
+  },
+  {
+    "type": "conversation",
+    "user_id": "default_user",
+    "role": "assistant",
+    "content": "Good morning. How may I assist you today?\n\nAs a professional banking assistant for SBI customers, I can assist with the following services:\n\n* Account opening and management\n* Loan and credit card applications\n* Bill payments and transfers\n* Balance inquiries and statement requests\n* Fund transfers and remittances\n* Credit card and loan repayment schedules\n* Customer service and support\n\nPlease let me know how I can assist you further."
+  },
+  {
+    "type": "conversation",
+    "user_id": "default_user",
+    "role": "user",
+    "content": "give me the number of the customer care"
+  },
+  {
+    "type": "conversation",
+    "user_id": "default_user",
+    "role": "assistant",
+    "content": "The customer care number for SBI is 1800 11 2211 (toll-free) or 1800 425 3800 (toll-free for hearing impaired)."
+  },
+  {
+    "type": "conversation",
+    "user_id": "default_user",
+    "role": "user",
+    "content": "what's the processing fee for the loan"
+  },
+  {
+    "type": "conversation",
+    "user_id": "default_user",
+    "role": "assistant",
+    "content": "The processing fee for an SBI loan is 1.00% of the loan amount, subject to a minimum of \u20b9500 and a maximum of \u20b910,000."
+  }
+]
